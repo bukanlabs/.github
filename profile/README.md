@@ -1,4 +1,4 @@
-<p align="center"><img src="avatar.png" width="160" alt="bukan B x mark, labs"></p>
+<p align="center"><img src="avatar.svg" width="160" alt="bukan B x mark with acid LABS tag"></p>
 
 # Bukan Labs
 
